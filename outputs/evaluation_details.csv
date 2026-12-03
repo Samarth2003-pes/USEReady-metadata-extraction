@@ -1,0 +1,60 @@
+File Name,Field,Expected,Predicted,Raw Exact Match,Trimmed Exact Match,Normalized Match,Document Has Prediction
+6683127-House-Rental-Contract-GERALDINE-GALINATO-v2-Page-1,Agreement Value,6500,6500,True,True,True,True
+6683127-House-Rental-Contract-GERALDINE-GALINATO-v2-Page-1,Agreement Start Date,20.05.2007,20.05.2007,True,True,True,True
+6683127-House-Rental-Contract-GERALDINE-GALINATO-v2-Page-1,Agreement End Date,20.05.2008,20.05.2008,True,True,True,True
+6683127-House-Rental-Contract-GERALDINE-GALINATO-v2-Page-1,Renewal Notice (Days),15.0,,False,False,False,True
+6683127-House-Rental-Contract-GERALDINE-GALINATO-v2-Page-1,Party One,"Antonio Levy S. Ingles, Jr. and/or Mary Rose C. Ingles",Antonio Levy S. Ingles. Jr. and/or Mary Rose C. Ingles,False,False,True,True
+6683127-House-Rental-Contract-GERALDINE-GALINATO-v2-Page-1,Party Two,GERALDINE O. GALINATO,GERALDINE O. GALINATO,True,True,True,True
+6683129-House-Rental-Contract-Geraldine-Galinato-v2,Agreement Value,6500,6500,True,True,True,True
+6683129-House-Rental-Contract-Geraldine-Galinato-v2,Agreement Start Date,20.05.2007,20.05.2007,True,True,True,True
+6683129-House-Rental-Contract-Geraldine-Galinato-v2,Agreement End Date,20.05.2008,20.05.2008,True,True,True,True
+6683129-House-Rental-Contract-Geraldine-Galinato-v2,Renewal Notice (Days),15.0,15,True,False,True,True
+6683129-House-Rental-Contract-Geraldine-Galinato-v2,Party One,"Antonio Levy S. Ingles, Jr. and/or Mary Rose C. Ingles",Antonio Levy S. Ingles. Jr. and/or Mary Rose C. Ingles,False,False,True,True
+6683129-House-Rental-Contract-Geraldine-Galinato-v2,Party Two,GERALDINE O. GALINATO,GERALDINE O. GALINATO,True,True,True,True
+18325926-Rental-Agreement-1,Agreement Value,4000,4000,True,True,True,True
+18325926-Rental-Agreement-1,Agreement Start Date,05.12.2008,05.12.2008,True,True,True,True
+18325926-Rental-Agreement-1,Agreement End Date,31.11.2009,04.11.2009,False,False,False,True
+18325926-Rental-Agreement-1,Renewal Notice (Days),90.0,90,True,False,True,True
+18325926-Rental-Agreement-1,Party One,MR.K.Kuttan,K.Kuttan,False,False,True,True
+18325926-Rental-Agreement-1,Party Two,P.M. Narayana Namboodri,P.M. Narayana Namboodri,False,True,True,True
+24158401-Rental-Agreement,Agreement Value,12000,,False,False,False,False
+24158401-Rental-Agreement,Agreement Start Date,01.04.2008,,False,False,False,False
+24158401-Rental-Agreement,Agreement End Date,31.03.2009,,False,False,False,False
+24158401-Rental-Agreement,Renewal Notice (Days),60.0,,False,False,False,False
+24158401-Rental-Agreement,Party One,Hanumaiah,,False,False,False,False
+24158401-Rental-Agreement,Party Two,Vishal Bhardwaj,,False,False,False,False
+36199312-Rental-Agreement,Agreement Value,3800,3800,True,True,True,True
+36199312-Rental-Agreement,Agreement Start Date,01.05.2010,,False,False,False,True
+36199312-Rental-Agreement,Agreement End Date,31.04.2011,,False,False,False,True
+36199312-Rental-Agreement,Renewal Notice (Days),30.0,30,True,False,True,True
+36199312-Rental-Agreement,Party One,Balaji.R,Balaji.R,False,True,True,True
+36199312-Rental-Agreement,Party Two,Kartheek R,Kartheek R,True,True,True,True
+44737744-Maddireddy-Bhargava-Reddy-Rental-Agreement,Agreement Value,3000,,False,False,False,True
+44737744-Maddireddy-Bhargava-Reddy-Rental-Agreement,Agreement Start Date,20.09.2010,,False,False,False,True
+44737744-Maddireddy-Bhargava-Reddy-Rental-Agreement,Agreement End Date,19.07.2011,,False,False,False,True
+44737744-Maddireddy-Bhargava-Reddy-Rental-Agreement,Party One,M.V.V. VIJAYA SHANKAR,"M. V, V« VI JAY A SHANKAR",False,False,True,True
+44737744-Maddireddy-Bhargava-Reddy-Rental-Agreement,Party Two,MADDIREDDY BHARGAVA REDDY,MADDIREDDY BHARGAVA REDDY,True,True,True,True
+47854715-RENTAL-AGREEMENT,Agreement Value,9000,9000,True,True,True,True
+47854715-RENTAL-AGREEMENT,Agreement Start Date,01.04.2010,01.04.2010,True,True,True,True
+47854715-RENTAL-AGREEMENT,Agreement End Date,31.02.2011,28.02.2011,False,False,False,True
+47854715-RENTAL-AGREEMENT,Renewal Notice (Days),60.0,60,True,False,True,True
+47854715-RENTAL-AGREEMENT,Party One,P C MATHEW,P C MATHEW,False,True,True,True
+47854715-RENTAL-AGREEMENT,Party Two,L GOPINATH,L GOPINATH,False,True,True,True
+50070534-RENTAL-AGREEMENT,Agreement Value,10000,10000,True,True,True,True
+50070534-RENTAL-AGREEMENT,Agreement Start Date,01.04.2010,01.04.2010,False,True,True,True
+50070534-RENTAL-AGREEMENT,Agreement End Date,30.03.2011,30.03.2011,True,True,True,True
+50070534-RENTAL-AGREEMENT,Renewal Notice (Days),90.0,90,True,False,True,True
+50070534-RENTAL-AGREEMENT,Party One,P. JohnsonRavikumar,P. JohnsonRavikumar,False,True,True,True
+50070534-RENTAL-AGREEMENT,Party Two,Saravanan BV,Saravanan BV,False,True,True,True
+54770958-Rental-Agreement,Agreement Value,5500,5500,True,True,True,True
+54770958-Rental-Agreement,Agreement Start Date,20.04.2011,20.04.2011,True,True,True,True
+54770958-Rental-Agreement,Agreement End Date,19.03.2012,19.03.2012,True,True,True,True
+54770958-Rental-Agreement,Renewal Notice (Days),60.0,60,True,False,True,True
+54770958-Rental-Agreement,Party One,Asha Ramesh & Ramesh K.N,Asha Ramesh & Ramesh.K.N.,False,False,True,True
+54770958-Rental-Agreement,Party Two,Sadasivuni Deepti & Sadasivuni Kiran,Sadasivuni Deepti & Sadasivuni Kiran,True,True,True,True
+54945838-Rental-Agreement,Agreement Value,8000,8000,True,True,True,True
+54945838-Rental-Agreement,Agreement Start Date,01.04.2011,01.04.2011,True,True,True,True
+54945838-Rental-Agreement,Agreement End Date,31.03.2012,31.03.2012,True,True,True,True
+54945838-Rental-Agreement,Renewal Notice (Days),90.0,90,True,False,True,True
+54945838-Rental-Agreement,Party One,K. Parthasarathy,K. Parthasarathy,True,True,True,True
+54945838-Rental-Agreement,Party Two,Veerabrahmam Bathini,Veerabrahmam Bathini,True,True,True,True

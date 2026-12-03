@@ -1,0 +1,6 @@
+python-docx
+pandas
+Pillow
+pytesseract
+google-genai
+python-dotenv
